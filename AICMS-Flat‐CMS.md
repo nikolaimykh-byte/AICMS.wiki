@@ -3,17 +3,17 @@
 
 AICMS — это революционная, бесплатная CMS на PHP с открытым исходным кодом, которая работает без базы данных. Все данные хранятся в простых и понятных JSON-файлах, что делает ваш сайт невероятно быстрым, безопасным и легким в управлении. Встроенный AI-ассистент поможет вам генерировать качественный контент прямо в админ-панели. Идеально подходит для лендингов, портфолио, блогов и сайтов малого бизнеса, где скорость и простота важнее избыточной функциональности традиционных CMS.
 
-<img width="1919" height="940" alt="backup" src="https://github.com/user-attachments/assets/c7be4f47-7e73-41ce-a281-2632e70c8e35" />
-<img width="1919" height="916" alt="diagnostic" src="https://github.com/user-attachments/assets/9b43944f-c478-462b-9d5d-82706daaeb42" />
-<img width="1919" height="934" alt="menu" src="https://github.com/user-attachments/assets/bf977b38-3e03-4ec0-82ed-30110033f1fe" />
-<img width="1916" height="947" alt="pages_editor" src="https://github.com/user-attachments/assets/e06b085e-b2d8-4658-afa3-25f1094ba1be" />
-<img width="1919" height="944" alt="pages_editor2" src="https://github.com/user-attachments/assets/a3d8546f-ee51-41f0-831f-0fc4e3d4317c" />
-<img width="1919" height="944" alt="pages_editor3" src="https://github.com/user-attachments/assets/764ac4ff-47df-425f-8d61-1e0cbca662cd" />
-<img width="1905" height="942" alt="sites" src="https://github.com/user-attachments/assets/3427a027-3b2b-45f6-9ba7-83bf60dbe41f" />
-<img width="1916" height="942" alt="sytem" src="https://github.com/user-attachments/assets/b711cc3e-8204-4992-b847-4f7325927a46" />
-<img width="1919" height="946" alt="templates_editor" src="https://github.com/user-attachments/assets/be1b251d-e2c3-47bb-a39c-5748df88de02" />
-<img width="1919" height="940" alt="templates_editor2" src="https://github.com/user-attachments/assets/e6a9ead4-2d1a-4b18-9005-abb6dfbe75fb" />
-<img width="1919" height="945" alt="templates_editor3" src="https://github.com/user-attachments/assets/f7c05389-b880-4880-995c-be84dbbc8eb3" />
+<img width="814" height="402" alt="backup" src="https://github.com/user-attachments/assets/c7be4f47-7e73-41ce-a281-2632e70c8e35" />
+<img width="814" height="402" alt="diagnostic" src="https://github.com/user-attachments/assets/9b43944f-c478-462b-9d5d-82706daaeb42" />
+<img width="814" height="402" alt="menu" src="https://github.com/user-attachments/assets/bf977b38-3e03-4ec0-82ed-30110033f1fe" />
+<img width="814" height="402" alt="pages_editor" src="https://github.com/user-attachments/assets/e06b085e-b2d8-4658-afa3-25f1094ba1be" />
+<img width="814" height="402" alt="pages_editor2" src="https://github.com/user-attachments/assets/a3d8546f-ee51-41f0-831f-0fc4e3d4317c" />
+<img width="814" height="402" alt="pages_editor3" src="https://github.com/user-attachments/assets/764ac4ff-47df-425f-8d61-1e0cbca662cd" />
+<img width="814" height="402" alt="sites" src="https://github.com/user-attachments/assets/3427a027-3b2b-45f6-9ba7-83bf60dbe41f" />
+<img width="814" height="402" alt="sytem" src="https://github.com/user-attachments/assets/b711cc3e-8204-4992-b847-4f7325927a46" />
+<img width="814" height="402" alt="templates_editor" src="https://github.com/user-attachments/assets/be1b251d-e2c3-47bb-a39c-5748df88de02" />
+<img width="814" height="402" alt="templates_editor2" src="https://github.com/user-attachments/assets/e6a9ead4-2d1a-4b18-9005-abb6dfbe75fb" />
+<img width="814" height="402" alt="templates_editor3" src="https://github.com/user-attachments/assets/f7c05389-b880-4880-995c-be84dbbc8eb3" />
 
 В чем идея?
 Проект родился из разочарования в чрезмерно сложных и зависимых от баз данных CMS. Настройка MySQL для каждого небольшого проекта казалась излишеством. Резервные копии были головной болью, и всегда существовала угроза SQL-инъекций.
